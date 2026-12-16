@@ -35,21 +35,33 @@ y_lb:
   css:
     theme:
       assets/css/y_lb.css: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
 
 openy-rose-menu:
   version: 0.1
   js:
     assets/js/openy_rose.behaviors.js: { minified: false }
+  dependencies:
+    - core/jquery
+    - core/drupal
 
 gated-content-hash-fix:
   version: 0.1
   js:
     assets/js/hash.behaviors.js: { minified: false }
+  dependencies:
+    - core/jquery
+    - core/drupal
 
 alerts:
   version: 0.1
   js:
     assets/js/alerts.behaviors.js: { minified: false }
+  dependencies:
+    - core/jquery
+    - core/drupal
 
 axios:
   version: 1.4.0
@@ -61,6 +73,7 @@ gated-content-vue:
   js:
     js/gated-content/dist/gated-content.umd.min.js: { minified: true }
   dependencies:
+    - core/drupalSettings
     - openy_system/polyfill
     - openy_gated_content/axios
     - openy_system/vue

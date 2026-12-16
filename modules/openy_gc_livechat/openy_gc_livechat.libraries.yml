@@ -3,3 +3,4 @@ chat:
     js/chat.js: {}
   dependencies:
     - core/jquery
+    - core/drupalSettings

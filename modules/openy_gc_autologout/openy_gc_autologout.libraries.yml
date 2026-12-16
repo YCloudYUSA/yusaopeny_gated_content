@@ -6,4 +6,5 @@ openy_gc_autologout:
     https://player.vimeo.com/api/player.js: {}
   dependencies:
     - core/jquery
+    - core/drupal
     - core/drupalSettings
