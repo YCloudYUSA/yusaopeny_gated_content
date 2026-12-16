@@ -4,6 +4,7 @@ logger:
     js/logger.behaviors.js: {}
   dependencies:
     - core/jquery
+    - core/drupal
     - core/drupalSettings
     - openy_system/axios
 
