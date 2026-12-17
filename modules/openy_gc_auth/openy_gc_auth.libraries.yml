@@ -4,4 +4,5 @@ auth_destination:
     js/auth.behaviors.js: {}
   dependencies:
     - core/jquery
+    - core/drupal
     - core/js-cookie

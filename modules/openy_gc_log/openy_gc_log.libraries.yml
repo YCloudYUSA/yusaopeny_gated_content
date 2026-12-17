@@ -4,6 +4,7 @@ logger:
     js/logger.behaviors.js: {}
   dependencies:
     - core/jquery
+    - core/drupal
     - core/drupalSettings
     - openy_system/axios
 
@@ -13,4 +14,5 @@ datepicker:
     js/datepicker.behaviors.js : {}
   dependencies:
     - core/jquery
+    - core/drupal
     - core/jquery.ui.datepicker
